@@ -1,0 +1,44 @@
+n,city,days,interests,start,status,location,n_violations,violations,tokens,seconds,log_path
+1,Jaipur,2,history|food,2026-12-02,crashed,,0,HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter,286,4.0,logs\run_20261201-234227-0da0f4.jsonl
+2,Paris,3,museums|art,2026-12-02,crashed,,0,HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter,318,3.4,logs\run_20261201-234235-a7a1ca.jsonl
+3,Delhi,1,history,2026-12-02,ok,"Delhi, India",0,,6655,116.5,logs\run_20261201-234243-0a6d5d.jsonl
+4,Hampi,2,ruins|nature,2026-12-02,ok,"Hampi, Hosapete taluk, Vijayanagara, Karnataka, 583239, India",0,,7545,140.1,logs\run_20261201-234443-1a5471.jsonl
+5,Hyderabad,2,history|food,2026-12-02,ok,"Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",0,,7912,91.0,logs\run_20261201-234707-5f686e.jsonl
+6,Springfield,1,parks,2026-12-02,crashed,,0,HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter,615,5.7,logs\run_20261201-234842-a053f1.jsonl
+7,Cherrapunji,2,waterfalls|viewpoints,2026-12-02,ok,"Sohra (Cherrapunji), Shella Bholaganj, East Khasi Hills, Meghalaya, 793108, India",0,,6774,119.5,logs\run_20261201-234852-1cd406.jsonl
+8,Mumbai,2,street food|shopping,2026-12-02,ok,"Mumbai, Mumbai Suburban District, Maharashtra, 400051, India",0,,6930,120.3,logs\run_20261201-235056-76415a.jsonl
+9,Bangalor,1,parks|cafes,2026-12-02,ok,"Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",0,,4308,79.6,logs\run_20261201-235300-31fc3f.jsonl
+10,Tokyo,3,museums|food|temples,2026-12-02,crashed,,0,HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter,365,3.7,logs\run_20261201-235423-84a4bf.jsonl
+11,London,2,museums|parks,2026-12-02,ok,"Greater London, England, United Kingdom",0,,6385,99.5,logs\run_20261201-235431-af658b.jsonl
+12,Rishikesh,2,nature|spiritual,2026-12-02,crashed,,0,HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter,439,4.5,logs\run_20261201-235615-51ebab.jsonl
+13,Leh,2,viewpoints|monasteries,2026-12-02,violations,"Leh, India",1,2026-12-03: no stops,4650,101.9,logs\run_20261201-235623-4c80d1.jsonl
+14,Kyoto,2,temples|gardens,2026-12-02,crashed,,0,HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter,360,4.5,logs\run_20261201-235809-9e3bd9.jsonl
+15,New York,3,art|food|parks,2026-12-02,crashed,,0,HTTPError: 504 Server Error: Gateway Timeout for url: https://overpass-api.de/api/interpreter,451,62.5,logs\run_20261201-235818-f7de6c.jsonl
+16,Reykjavik,2,nature|viewpoints,2026-12-02,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.8,logs\run_20261201-235924-805534.jsonl
+17,Varanasi,1,temples|ghats,2026-12-03,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.6,logs\run_20261202-000005-2a919b.jsonl
+18,Goa,2,beaches|food,2026-12-03,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.4,logs\run_20261202-000045-3d1b7e.jsonl
+19,Shillong,1,skateboarding,2026-12-03,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.9,logs\run_20261202-000126-c81873.jsonl
+20,Udaipur,2,palaces|lakes,2026-12-03,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.4,logs\run_20261202-000207-941a14.jsonl
+21,Cairo,2,ancient history|museums,2026-12-03,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.6,logs\run_20261202-000247-341f45.jsonl
+22,Singapore,1,nature|food,2026-12-03,crashed,,0,"LLMError: Gave up after 3 attempts: HTTP 429: {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede",0,36.4,logs\run_20261202-000328-b8ae41.jsonl
